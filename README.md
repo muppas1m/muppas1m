@@ -12,21 +12,21 @@
 
 <p align="center"><b>Socials</b></p>
 <p align="center">
-<a href="https://www.github.com/MaheshMuppasani" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/muppasani-mahesh/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
+<a href="https://www.github.com/muppas1m" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/muppasani-mahesh/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
 
 <p align="center"><b>Badges</b></p>
 <p align="center"><b>Github Stats</b></p>
 
 <div align="center">
 
-<a href="http://www.github.com/MaheshMuppasani"><img src="https://github-readme-stats.vercel.app/api?username=MaheshMuppasani&show_icons=true&hide=&count_private=true&title_color=f97316&text_color=ffffff&icon_color=f97316&bg_color=000000&hide_border=true&show_icons=true" alt="MaheshMuppasani's GitHub stats" /></a>
+<a href="http://www.github.com/muppas1m"><img src="https://github-readme-stats.vercel.app/api?username=muppas1m&show_icons=true&hide=&count_private=true&title_color=f97316&text_color=ffffff&icon_color=f97316&bg_color=000000&hide_border=true&show_icons=true" alt="MaheshMuppasani's GitHub stats" /></a>
 
-<a href="http://www.github.com/MaheshMuppasani"><img src="https://github-readme-streak-stats.herokuapp.com/?user=MaheshMuppasani&stroke=ffffff&background=000000&ring=f97316&fire=f97316&currStreakNum=ffffff&currStreakLabel=f97316&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+<a href="http://www.github.com/muppas1m"><img src="https://github-readme-streak-stats.herokuapp.com/?user=muppas1m&stroke=ffffff&background=000000&ring=f97316&fire=f97316&currStreakNum=ffffff&currStreakLabel=f97316&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
 
-<a href="https://github.com/MaheshMuppasani" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaheshMuppasani&langs_count=10&title_color=f97316&text_color=ffffff&icon_color=f97316&bg_color=000000&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
-<p align="center"><img src="https://komarev.com/ghpvc/?username=MaheshMuppasani&label=Profile%20Views&color=9bff37&style=plastic" alt="MaheshMuppasani" /> </p>
+<a href="https://github.com/muppas1m" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muppas1m&langs_count=10&title_color=f97316&text_color=ffffff&icon_color=f97316&bg_color=000000&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=muppas1m&label=Profile%20Views&color=9bff37&style=plastic" alt="MaheshMuppasani" /> </p>
 <!--
-**MaheshMuppasani/MaheshMuppasani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**muppas1m/muppas1m** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
