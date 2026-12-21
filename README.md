@@ -39,12 +39,6 @@ It works in the apps I connect through MCP, writes and runs code in its own sand
 
 The source is private. I've written up the architecture and the problems I ran into at [maheshlabs.com/matali](https://maheshlabs.com/matali/), and [matali-ai/matali](https://github.com/matali-ai/matali) shows what it can do.
 
-<details>
-<summary><b>Screenshot of the HUD</b></summary>
-<br>
-<img alt="The Matali HUD: the ring in the centre reads Standing by, with live tiles for the brain and its backup, system load, model spend and health around it, and the chat panel on the right. The weather location and the activity list are blurred." src="assets/hud.jpg" width="100%">
-</details>
-
 ## Selected work
 
 | Result | What I built |
