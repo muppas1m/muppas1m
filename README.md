@@ -2,7 +2,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-night.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-parchment.svg">
-  <img alt="Mahesh Muppasani, Generative AI Engineer. Building Matali: an autonomous, voice-first AI assistant that does real work." src="assets/header-parchment.svg" width="100%">
+  <img alt="Mahesh Muppasani, Generative AI Engineer. Building Matali, a voice-first AI assistant." src="assets/header-parchment.svg" width="100%">
 </picture>
 </p>
 
@@ -12,9 +12,9 @@ Hi, I'm Mahesh. I build AI agents and generative AI applications that hold up in
 
 ## Matali
 
-Matali is an autonomous, voice-first AI assistant that does real work. I'm designing and building it on my own, because I wanted an assistant I could hand real tasks to and still know what it would do before it acted.
+I'm building Matali, a voice-first AI assistant. I design and build it on my own, because I wanted a personal assistant I could hand real tasks to and still know what it would do before it acted.
 
-It works in the apps I connect through MCP, writes and runs code in its own sandboxed computer, remembers what matters, and keeps working through schedules and automations while I'm away. Anything I haven't allowed waits for my approval, and that check is enforced in code.
+It works in the apps I connect through MCP, writes and runs code in its own sandboxed computer, remembers what matters, and keeps working autonomously through schedules and automations while I'm away. Anything I haven't allowed waits for my approval, and that check is enforced in code.
 
 <p>
 <picture>
